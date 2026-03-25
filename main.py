@@ -35,3 +35,5 @@ def agregar_servicio(nuevo: dict):
     return {
         "mensaje": "¡Servicio guardado!"
     }
+
+print("hola")
